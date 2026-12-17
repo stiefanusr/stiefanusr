@@ -10,7 +10,7 @@
 - 📊 **Tax Revenue Monitoring** — tracking target realization, YoY growth, monthly comparisons, and daily settlement trends
 - 🔎 **Taxpayer & Sector Analytics** — breaking down contributions by business sector (KLU), tax type (MAP), organizational unit, and top contributors
 - ⚙️ **Reporting & Dashboard Automation** — building lightweight web-based dashboards and structured SQL workflows to streamline recurring tax analysis
-- 🔒 **Data Privacy First** — all public repositories and visual demos use strictly anonymized or synthetic datasets
+- 🔒 **Data Privacy First** — production tax projects are kept private; public demos and case studies use strictly anonymized or synthetic datasets
 
 ---
 
@@ -51,11 +51,13 @@
 
 ---
 
-### Featured Portfolio
+### Featured Work
 
-| Project | Analytical Focus | Toolkit | Status |
+| Project | Analytical Focus | Toolkit | Access |
 | :--- | :--- | :--- | :--- |
-| [**dashboard-pajak**](https://github.com/stiefanusr/dashboard-pajak) | Interactive tax revenue monitoring dashboard covering target realization gauge, YoY growth, monthly comparison, sector/MAP/unit breakdown, and daily settlement trends. | SQL, PHP, Tabler UI, Apache ECharts | 🚧 In Progress |
+| **Tax Revenue Monitoring Dashboard** | Interactive dashboard covering target realization gauge, YoY growth, monthly comparison, sector/MAP/unit breakdown, and daily settlement trends. | SQL, PHP, Tabler UI, Apache ECharts | 🔒 Private (In Progress) |
+
+*Note: Active tax monitoring repositories are kept private for data confidentiality. Anonymized demos and public SQL analytics case studies are planned for public release.*
 
 ---
 
